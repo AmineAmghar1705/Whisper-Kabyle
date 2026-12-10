@@ -61,6 +61,9 @@ Doubles lettres, petites fautes d'orthographe ou mots mal découpés ne comptent
 
 Sur 60 phrases, **5 références sont fausses** (le locuteur ne dit pas la phrase écrite) : 8 %, donc
 probablement une quarantaine dans les 500 du test. Elles sont exclues du décompte ci-dessous.
+Les 500 phrases du test sont pourtant **gardées telles quelles** pour le WER et le CER : tous les modèles sont
+pénalisés de la même façon, la comparaison reste juste, et les chiffres restent comparables aux résultats publiés.
+Conséquence : même un modèle parfait n'atteindrait pas 0 %.
 
 | | Sens compris (55 phrases) |
 |---|---|
