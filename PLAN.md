@@ -9,7 +9,7 @@ honnête, puis en faire une démo et une ligne de CV.
 |---|---|
 | 1. Mesure de départ | ✅ terminée le 25/11/2026 |
 | 2. Analyse des erreurs par un kabylophone | ✅ terminée le 10/12/2026 |
-| 3. Entraînement sur Kaggle | ⏳ en cours (3.0 à 3.2 faits, prochaine : 3.3) |
+| 3. Entraînement sur Kaggle | ⏳ en cours (3.0 à 3.2 faits, 3.3 lancée le 30/12/2026) |
 | 4. Démo et mise en valeur | à faire |
 | 5. L'agent (Whisper + Rag-Lois) | plus tard |
 
@@ -95,8 +95,12 @@ C'est le cœur du projet, découpé en petites étapes : un entraînement qui pl
 - Durée estimée du vrai entraînement : environ 3 h 45 par passage complet sur le train.
 
 ### 3.3 : Entraînement complet
-- [ ] Écrire le script. À prévoir : « Save & Run All » et copie des sauvegardes hors de Kaggle (proposition : dépôt
-  privé Hugging Face), car `/kaggle/working` a été perdu lors d'un redémarrage le 28/12/2026.
+- [x] Écrire le script (30/12/2026, `kaggle/entrainement.py`) : 2 passages, soit 9 528 pas (environ 7 h 30), et une
+  sauvegarde tous les 1 000 pas sur un dépôt privé Hugging Face, car `/kaggle/working` a été perdu le 28/12/2026.
+- [x] Essai de l'envoi et de la reprise sur Kaggle (30/12/2026, `kaggle/essai_entrainement.ipynb`) : sauvegardes reçues
+  aux pas 20 et 40 sur le dépôt privé, reprise réussie.
+- [x] Lancer `kaggle/entrainement_complet.ipynb` avec « Save & Run All » (lancé le 30/12/2026 vers 23 h 20, durée prévue
+  8 à 9 h). Suivi : `last-checkpoint/trainer_state.json` sur le dépôt `Aminovic06/whisper-small-kabyle`.
 - [ ] Whisper-small sur tout le train, avec suivi du WER **et** du CER sur le *dev*, des phrases que le modèle
   ne voit pas pendant l'entraînement.
 - [ ] Kaggle coupe les sessions au bout d'environ 12 heures, d'où une **sauvegarde régulière** du modèle
