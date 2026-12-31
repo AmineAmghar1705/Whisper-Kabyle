@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reconnaissance vocale du kabyle</title>
+<style>
+ :root{--fond:#f7f5ef;--carte:#fff;--texte:#1f2a33;--doux:#5d6872;--trait:#dcd8cc;--bleu:#1d5c8f;--rouge:#b3372b}
+ @media (prefers-color-scheme:dark){:root{--fond:#14191d;--carte:#1d242a;--texte:#e9ecee;--doux:#a2adb6;--trait:#36414a;--bleu:#7db8e6;--rouge:#f08a7e}}
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.55 -apple-system,system-ui,"Segoe UI",sans-serif}
+ main{max-width:680px;margin:0 auto;padding:40px 20px 56px}
+ h1{font-size:1.9rem;line-height:1.2;margin:0 0 8px} h2{font-size:1.1rem;margin:36px 0 10px}
+ p{margin:0 0 14px} .doux{color:var(--doux);font-size:.92rem} a{color:var(--bleu)}
+ .carte{background:var(--carte);border:1px solid var(--trait);border-radius:12px;padding:20px;margin-top:22px}
+ button,.fichier{font:inherit;font-weight:600;border-radius:8px;border:1px solid var(--bleu);padding:10px 18px;cursor:pointer;background:none;color:var(--bleu);display:inline-block}
+ button.plein{background:var(--bleu);color:var(--carte)} button.actif{background:var(--rouge);border-color:var(--rouge);color:var(--carte)}
+ button:disabled{opacity:.5;cursor:default} .fichier input{position:absolute;opacity:0;width:1px;height:1px}
+ :focus-visible,.fichier:focus-within{outline:3px solid var(--bleu);outline-offset:2px}
+ .rang{display:flex;flex-wrap:wrap;gap:10px;align-items:center} progress{width:100%;height:10px;accent-color:var(--bleu)}
+ #texte{font-size:1.45rem;line-height:1.4;min-height:2.1em;margin:18px 0 4px;overflow-wrap:anywhere} #etat{min-height:1.5em;margin:0}
+ #ecoute{width:100%;margin-top:14px} .exemple{border-top:1px solid var(--trait);padding:12px 0} .exemple p{margin:0 0 8px}
+ [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+ <h1>Reconnaissance vocale du kabyle</h1>
+ <p>Parlez en kabyle, la page écrit ce que vous dites. Le modèle tourne dans votre navigateur :
+ votre voix ne quitte pas votre appareil.</p>
+
+ <section class="carte">
+  <div id="chargement">
+   <button id="charger" class="plein">Charger le modèle (290 Mo)</button>
+   <p class="doux" style="margin:12px 0 0">Mieux vaut un ordinateur et du Wi-Fi. Le navigateur garde ensuite le modèle en mémoire.</p>
+   <progress id="barre" max="100" value="0" aria-label="Chargement du modèle" hidden></progress>
+  </div>
+  <div id="outils" hidden>
+   <div class="rang">
+    <button id="micro" class="plein">Parler</button>
+    <label class="fichier">Choisir un audio<input id="fichier" type="file" accept="audio/*"></label>
+   </div>
+   <audio id="ecoute" controls hidden></audio>
+   <p id="texte" lang="kab" aria-live="polite"></p>
+  </div>
+  <p id="etat" class="doux" role="status"></p>
+ </section>
+
+ <section id="exemples" hidden>
+  <h2>Vous ne parlez pas kabyle ? Essayez ces phrases</h2>
+  <div id="liste"></div>
+  <p class="doux">Phrases du test Common Voice (CC0), dites par des voix que le modèle n'a jamais entendues.</p>
+ </section>
+
+ <h2>Ce que vaut le modèle</h2>
+ <p>Sur 500 phrases de test, la version de cette page se trompe sur 31,1 % des mots. Le modèle complet est à 29,7 %,
+ contre 41,1 % pour le meilleur Whisper kabyle publié auparavant.</p>
+ <p class="doux">Il a appris sur des phrases courtes et lues : une conversation ou un lieu bruyant donneront plus d'erreurs.
+ Méthode et limites : <a href="https://huggingface.co/Aminovic06/whisper-small-kabyle" target="_blank" rel="noopener">fiche du modèle</a>.</p>
+</main>
+<script type="module" src="page.js"></script>
+</body>
+</html>

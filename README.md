@@ -5,7 +5,7 @@ rigoureuse face aux modèles existants.
 
 > Projet en cours. Modèle entraîné : **29,7 % de WER**, contre 41,1 % pour le meilleur Whisper kabyle publié,
 > sur les mêmes 500 phrases. Modèle publié : [Aminovic06/whisper-small-kabyle](https://huggingface.co/Aminovic06/whisper-small-kabyle).
-> Reste à faire : mettre la démo en ligne.
+> **[Essayer la démo](https://huggingface.co/spaces/Aminovic06/whisper-kabyle-demo)** : elle tourne dans le navigateur, la voix ne quitte pas l'appareil.
 
 ## Pourquoi
 
@@ -34,7 +34,13 @@ python donnees.py                    # télécharge le test dans data/
 python evaluer.py whisper-small      # ou blueraccoon, mms, kabyle ; --n 500 par défaut
 ```
 
-Démo sur son propre ordinateur : `pip install gradio`, puis `python demo/app.py`.
+## Démo
+
+[En ligne](https://huggingface.co/spaces/Aminovic06/whisper-kabyle-demo) (`demo_web/`) : le modèle, converti en ONNX et allégé (`convertir_onnx.py`), passe de
+967 à 287 Mo et tourne dans le navigateur. Sur les mêmes 500 phrases, il est à **31,1 % de WER et 11,6 % de CER**
+(29,7 % et 10,9 % pour l'original).
+
+Version Python, avec le modèle d'origine : `pip install gradio`, puis `python demo/app.py`.
 
 ## Résultats (test Common Voice 22, 500 phrases)
 
