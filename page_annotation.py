@@ -1,4 +1,4 @@
-"""Étape 2 : crée annoter.html, page pour écouter et juger les 60 phrases de resultats/a_annoter.csv.
+"""Étapes 2 et 3.4 : crée annoter.html, page pour écouter et juger les 60 phrases de resultats/a_annoter.csv.
 
 Usage : python page_annotation.py && open annoter.html
 Les choix sont gardés dans le navigateur ; le bouton « Exporter » télécharge verdicts.csv,
@@ -12,6 +12,7 @@ import pandas as pd
 feuille = pd.read_csv("resultats/a_annoter.csv", keep_default_na=False)
 lignes = [
     {"n": i + 1, "path": r["path"], "attendu": r["sentence"], "blue": r["blueraccoon"], "mms": r["mms"],
+     "kabyle": r["kabyle"], "ok_kabyle": r["ok_kabyle"],
      "ok_blueraccoon": r["ok_blueraccoon"], "ok_mms": r["ok_mms"], "ref_fausse": r["ref_fausse"], "note": r["note"]}
     for i, r in feuille.iterrows()
 ]
@@ -41,9 +42,9 @@ Raccourci : la touche <b>espace</b> rejoue la dernière phrase écoutée.</p>
 <div id="liste"></div>
 <script>
 const LIGNES = __DONNEES__;
-const CLE = "whisper-kabyle-verdicts-v2";  // v2 : repart du CSV corrigé le 10/12
+const CLE = "whisper-kabyle-verdicts-v3";  // v3 : ajout de notre modèle, repart du CSV
 const etat = JSON.parse(localStorage.getItem(CLE) || "{}");
-for (const l of LIGNES) if (!etat[l.n]) etat[l.n] = {b: l.ok_blueraccoon, m: l.ok_mms, r: l.ref_fausse, note: l.note};
+for (const l of LIGNES) if (!etat[l.n]) etat[l.n] = {b: l.ok_blueraccoon, m: l.ok_mms, k: l.ok_kabyle, r: l.ref_fausse, note: l.note};
 let dernier = null;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
@@ -60,15 +61,17 @@ function dessiner() {
      <tr class="att"><td class="l">attendu</td><td>${esc(l.attendu)}</td></tr>
      <tr><td class="l">BlueRaccoon</td><td>${esc(l.blue)}</td></tr>
      <tr><td class="l">MMS</td><td>${esc(l.mms)}</td></tr>
+     <tr><td class="l">Notre modèle</td><td>${esc(l.kabyle)}</td></tr>
     </table>
     <div class="choix">BlueRaccoon :&nbsp;${radio(l.n,"b","oui","ok")}${radio(l.n,"b","non","faux")}
      &nbsp;&nbsp; MMS :&nbsp;${radio(l.n,"m","oui","ok")}${radio(l.n,"m","non","faux")}
+     &nbsp;&nbsp; Notre modèle :&nbsp;${radio(l.n,"k","oui","ok")}${radio(l.n,"k","non","faux")}
      &nbsp;&nbsp; <label><input type="checkbox" ${etat[l.n].r==="oui"?"checked":""} onchange="choisir(${l.n},'r',this.checked?'oui':'')"> réf fausse</label></div>
     <input type="text" placeholder="remarque (facultatif)" value="${esc(etat[l.n].note)}" oninput="choisir(${l.n},'note',this.value)">
    </div>`).join("");
   LIGNES.forEach(l => marquer(l.n)); filtrer();
 }
-function fait(n) { const e = etat[n]; return e.r === "oui" || (["oui","non"].includes(e.b) && ["oui","non"].includes(e.m)); }
+function fait(n) { const e = etat[n]; return e.r === "oui" || (["oui","non"].includes(e.b) && ["oui","non"].includes(e.m) && ["oui","non"].includes(e.k)); }
 function marquer(n) {
   const c = document.getElementById("c"+n);
   c.classList.toggle("fait", fait(n));
@@ -87,8 +90,8 @@ function filtrer() {
 }
 function exporter() {
   const q = s => '"' + String(s).replace(/"/g,'""') + '"';
-  const csv = ["path,ok_blueraccoon,ok_mms,ref_fausse,note"].concat(
-    LIGNES.map(l => [l.path, etat[l.n].b, etat[l.n].m, etat[l.n].r, etat[l.n].note].map(q).join(","))).join("\\n");
+  const csv = ["path,ok_blueraccoon,ok_mms,ok_kabyle,ref_fausse,note"].concat(
+    LIGNES.map(l => [l.path, etat[l.n].b, etat[l.n].m, etat[l.n].k, etat[l.n].r, etat[l.n].note].map(q).join(","))).join("\\n");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"})); a.download = "verdicts.csv"; a.click();
 }

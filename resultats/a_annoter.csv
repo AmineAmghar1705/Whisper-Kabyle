@@ -1,61 +1,61 @@
-path,sentence,blueraccoon,wer_blueraccoon,mms,wer_mms,ok_blueraccoon,ok_mms,ref_fausse,note
-common_voice_kab_22326653.mp3,Wlac,Ulac.,1.0,ulac,1.0,oui,oui,,Wlac = Ulac (orthographe)
-common_voice_kab_22343243.mp3,Ɣriɣ-d i tɣellist.,Ɣriḍ i tɣellist.,0.5,ɣri di tɣellist,0.75,oui,oui,,revu (strict).
-common_voice_kab_23229165.mp3,Ccwi nfaq-awen ay imzeɣyal!,Cfiɣ n Faqawen ay imzeɣyal.,0.6,cfiɣ n faqawen a imzeɣyad,1.0,oui,oui,,revu (strict). supposé : « 2 les deux » répété = phrase 3
-common_voice_kab_24489807.mp3,Aql-i deg-s i ttjerribeɣ.,Aql-i d deg-s i tt-tjerriba.,0.5,aqlid deg- sittjerribeɣ,0.83,non,oui,,revu (strict).
-common_voice_kab_22855994.mp3,"Iḍelli, ɣabeɣ deg uɣerbaz.","Iḍelli, aba deg uheṛbaz.",0.5,iḍelli ada deg uɣerbaz,0.25,non,non,,
-common_voice_kab_21577612.mp3,Tellam tettettem aṭas.,Tellim tettettmaṭas.,1.0,tellamtettettem aṭas,0.67,non,non,,
-common_voice_kab_17542119.mp3,Ad yeks i lεedra n tefsut,Ad yekkes i leɛdren tefsugt.,0.67,ad yekksileɛedr n tefsut,0.5,non,non,,revu (strict). supposé : « 5 aucun » = phrase 7
-common_voice_kab_23175362.mp3,Aman ttazzalen ddaw tqenṭert.,Aman d tazzalen ddaw tqenṭert.,0.5,aman d tazzalen d awtqenṭert,1.0,oui,non,,d tazzalen = ttazzalen à l'oral
-common_voice_kab_18313059.mp3,Sɛan inebgawen.,Tɛanin bgawen.,1.0,sɛan inebgawen,0.0,non,oui,,
-common_voice_kab_20494333.mp3,Ekk.,Ekk.,0.0,ikk,1.0,oui,oui,,ikk = Ekk
-common_voice_kab_20148664.mp3,"Yunag s tmara ɣer Fransa deg useggas alef u ttɛemya u ṛebɛa u settin, syin akin ɣer Meṛṛuk.","Yunag, setmara ɣef Ransa di seg wass alef u tesɛemya u ṛebɛa U Settin s inakkin ɣer Lmerruk.",0.56,yiwen-iyesetemara ɣef fransa diseggas alfut sɛemyaw ṛebɛa usettin sinakkin ɣer lmeṛruk,0.83,non,oui,,revu (strict). MMS le plus proche
-common_voice_kab_17966408.mp3,Ayen yettɣimi d imuras akter n wayen ixeddem.,Ayen yettɣimi d imuras akk tanway n ixeddu.,0.5,ayen yettɣimi dimuras aktan wayen ixedda,0.62,non,oui,,revu (strict).
-common_voice_kab_20359321.mp3,D aḥric kan seg uɣbel.,D aḥric kan seg Google.,0.2,d aḥrif kan seg uɣbel,0.2,non,oui,,BlueR : uɣbel → Google
-common_voice_kab_23067645.mp3,Ceyyeɛ-iyi-d ḥedd tura yakan.,Jeggeɣ yid-ḥedd tura yakan.,0.5,ceggeɛ-i yi-dḥedd t ura yakkan,1.17,non,oui,,
-common_voice_kab_20357765.mp3,Nuzur.,D uzur.,2.0,nuzur,0.0,non,oui,,
-common_voice_kab_20392060.mp3,Ddut-asen s leɛqel.,Ddu tasens leɛqel-a.,1.0,ddut-asen s leɛqel,0.0,oui,oui,,revu (strict). MMS identique à la réf
-common_voice_kab_21513256.mp3,Llant swaswa deffir-i.,Llan swaswa deffir-i.,0.25,llantswaswad ffiri,1.0,non,oui,,revu (strict). MMS : orthographe seulement
-common_voice_kab_18281040.mp3,Dhut kan d yiman-nwen.,Dhu-t kan d yiman-nwen.,0.4,dhut kan d yiman-nwen,0.0,oui,oui,,MMS identique à la réf
-common_voice_kab_24349855.mp3,Tzemreḍ ad yi-teǧǧeḍ ddqiqa nekk d Mayas?,Tzemreḍ ad iyi-teǧǧaḍ ddqiqen deg d mayya-s?,0.75,tzemreḍ-iyi teǧǧeḍ ṭqiqen deg d mayas,0.5,oui,non,,revu (strict).
-common_voice_kab_17581053.mp3,Ferneɣ ad mmteɣ gar yedlisen-iw.,Herneɣ ad mmteɣ gar yidlis n yimu.,0.67,terrneɣ ad mteɣ ger yebdisen-iw,0.67,non,non,,revu (strict). BlueR strictement faux
-common_voice_kab_21766149.mp3,Tekksemt-aɣ-tent-id.,Teksemtaɣ-tent-id.,0.5,tekksemtaɣ-tent-id,0.5,oui,non,,
-common_voice_kab_28791367.mp3,Iqeddacen-nni muhlen am tkeḍfin.,Iqeddac-nni muhlan-am deg teffin.,0.8,iqeddac-nnimuhlenamdeg tefḥim,1.0,oui,oui,,
-common_voice_kab_21843033.mp3,Idles-nwen d taqbaylit.,Idlisen-nwent taqbaylit.,0.75,yidlis-nwen d taqbaylit,0.25,oui,oui,,
-common_voice_kab_18762286.mp3,"Yeqqim ɣef lbuṭa n walim, yettkiyyif Nasim, yettxemmim.","Yeqqim ɣef lbuṭel walim, yettkeyyif Nasim, yettxemmim.",0.38,yeqqim ɣef lbuṭan walim yettkeyyifenasim yettxemmim,0.5,oui,non,,
-common_voice_kab_19359970.mp3,Lehna i at tmeɣra.,Lehna i as-d-tmeɣra.,0.5,lehna iy at-tmeɣra,0.25,oui,oui,,
-common_voice_kab_19334345.mp3,Ḍṣan akk.,Ḍḍsen akk.,0.5,ḍsan akk,0.5,oui,oui,,
-common_voice_kab_22865297.mp3,Ur awent-reggleɣ tamuɣli.,Ur awent-reggleɣ tameɣli.,0.25,ur awent-regelleɣ tamuɣlit,0.5,oui,non,,
-common_voice_kab_24230688.mp3,D aseɛdi win iwumi i tettwakkes lmeɛṣiya-s.,D asɛad-iw i umi tettwakkes lmeɛṣel-as.,0.75,d asɛediwin umi tettwakkas l meɛṣiyas,0.88,oui,oui,,
-common_voice_kab_17447145.mp3,aseqqamu unnig n tneslemt,"Aseqqamu unnig, netta ntelhemt.",0.5,aseqqamuunnig netnetlemt,1.0,,,oui,
-common_voice_kab_20361344.mp3,Kkreɣ-d zikk ass-a.,Kkreɣ zik ass-a.,0.4,kkreɣ-d zik assa,0.6,oui,oui,,
-common_voice_kab_18378728.mp3,Ssnent ad xedment kullec?,Ssnent ad xedment kullec?,0.0,ssnent ad xedm-d kullec,0.5,oui,oui,,
-common_voice_kab_21766148.mp3,At tmurt-is gezren-t am yiḍan.,Aɛd tmurt-is yezrent am yiḍan.,0.43,ɛt tmurt-is yezrent am yiḍan,0.43,oui,non,,
-common_voice_kab_22915781.mp3,Rut anect ay awen-yehwan.,Rufan ccetwen yehwan.,0.8,urufanct awen yehwan,0.6,,,oui,
-common_voice_kab_17408200.mp3,iwala asif azedgan,Iwala asif-as-d kan.,1.0,iwala asif az-dgi,0.67,,,oui,
-common_voice_kab_23010508.mp3,Yumes uleṭṭuḍ n werkas-inu.,Yumes ur ṭṭur d nwerkas-inu.,0.8,yumes ur ṭṭuḍ n werkas-inu,0.4,oui,oui,,
-common_voice_kab_18275964.mp3,Sarameɣ fukken fell-ak iɣeblan.,Sarameɣ fukken fell-ak iɣeblan.,0.0,srameɣ fukken fell-ak iɣeblan,0.2,oui,oui,,
-common_voice_kab_23072853.mp3,Anwa umi tettwaru tebṛat-nni?,Anwa i mmi-tt-wanu teɣraḍ-tt-nni?,1.2,anwa mi tettwaru tebrat-nni,0.4,non,oui,,
-common_voice_kab_18119602.mp3,Icedha ad iwali yelli-s.,Icetha ad iwel i yelli-s.,0.6,yecetha ad iweli yell-is,0.8,oui,oui,,
-common_voice_kab_22732782.mp3,Yuba yeffud.,Yuba ifud.,0.5,yuba yeffud,0.0,oui,oui,,
-common_voice_kab_17771059.mp3,"Farzen-d yinagmayen izzayriyen ladɣa Mulud Mɛemri, Yusef Nasib d Salem Cakir talliyin n unerni n tmedyazt taqbaylit.","Ferzen, di inagma-in izzayriyen, ladɣa Mulud Mɛemri, Yusef Nasib, ssalem Cakar, talliyin nunar-nni n temdyes taqbaylit.",0.56,ferzen-d yinagmayen i zzayriyen la dɣamulid mɛemri yusef n asibsa lemcakir talliyin n unerni n temedyis taqbaylit,0.56,oui,non,,MMS ne distingue pas les noms propres
-common_voice_kab_18088977.mp3,Aserdas imekken abeckiḍ-is s argaz-nni.,Aserdas imekken amek i t-isargazen-nni.,0.57,aserdas imekken abeckitiss argaz-nni,0.43,non,oui,,
-common_voice_kab_17876111.mp3,Acḥal tuɣ tesεiḍ di leεmer-ik m'akken tekker lgirra?,Acḥal s uɣesɛaḍ leɛmer-ik makken i sker lgira!,0.8,acḥal s uɣ tsɛiẓ lɛmr-ik m akken iskerdira,0.6,non,non,,
-common_voice_kab_17948030.mp3,"Ma ikemmel itess akka, ilaq-as kan ad yeṭṭef aṭaksi ara t-yawin s axxam.",Ma ikemmel-itt taker ilaq kan ad yettaḍḍaf ataxiyat ittawin s axxam.,0.53,ma ikemlitessake ilaq kan ad yettaṭṭaf aṭaksiyat ittawin s axxam,0.6,non,non,,
-common_voice_kab_19188905.mp3,Irennu lgaz i tmes.,Irimen-nnu lgaz i tmes.,0.5,irrinnu lgazitnes,1.0,non,non,,
-common_voice_kab_18281402.mp3,Teddmeḍ-n leḥwayeǧ-im?,Teddmeḍḍen leḥwayeǧen.,1.0,xeddmeḍen leḥwayeǧi,1.0,oui,non,,"MMS faux, BlueR juste"
-common_voice_kab_19382442.mp3,Ayagi umi cfiɣ.,Ɣiagi umicfiɣ.,1.0,ayagi umi cfiɣ,0.0,non,oui,,
-common_voice_kab_17622375.mp3,Ad iruḥ ar tussna i iḥeṛcen.,Ad iruḥ ɣer tusna yeḥṛcen.,0.67,ad iruḥ ɣer tusen a iḥercen,0.67,oui,oui,,les deux justes
-common_voice_kab_28535070.mp3,Ur yessefk ad geɣ laman deg Lḥusin n Caɛban u Ṛemḍan.,Ur yessefk ad geɣ laman deg yixusin n cceɛban ur mmḍan.,0.36,ur yessefka deg aɣlaman deg uḥusin n ceɛban ur umḍan,0.73,oui,oui,,"BlueR plus complet, MMS reste juste"
-common_voice_kab_18313064.mp3,Zwir allaɣ-im.,Zwirellaɣ-im.,0.67,zwir laɣim,0.67,,,oui,
-common_voice_kab_35071333.mp3,"Zik sɛiɣ ileɣman, tura ulac ɣur-i.","Deg tariḍ i leɣman, ddeg tuda ur yelli ccɣuṛ-i.",1.29,zig sɛiɣ i leɣman tura ulac ɣur-i,0.43,non,oui,,
-common_voice_kab_21577525.mp3,Tekkseḍ-asent-ten-id.,Tekkesdeɣ-asent-t-id.,0.5,tekkeseḍ-asent-t-id,0.5,non,oui,,
-common_voice_kab_18988130.mp3,"Ɛelmeɣ ad s-tiniḍ d timmuxlelt, maca ikad-iyi-d ḥemmleɣ uletma-k-nni tamecṭuḥt.","Ɛelmeɣ ad as-tiniḍ d timuxlen, tmaca ikad-iyi ḥemmleɣ, tmakt-nni tamecṭuḥt.",0.4,ɛelmeɣ ad as tinut timmuxlelt maca ikkad iyi-d ḥemmleɣ edtmat-nni tamecṭuḥ,0.47,oui,non,,"MMS faux, BlueR valide"
-common_voice_kab_17579466.mp3,nekk yid-k zun d-atmaten,nekk yid-k ẓẓemdat mafan,0.5,nekk yidek zemdatmatan,0.83,non,non,oui,
-common_voice_kab_17842137.mp3,Ad teddu tegrest.,Ad teddu trust.,0.33,ad teddu tegrest,0.0,non,oui,,
-common_voice_kab_19061529.mp3,Tinifift tezzi yes-i.,Tin itif i tessazit-is i.,1.25,tinif-ift sezziysi,1.0,non,oui,,
-common_voice_kab_18568583.mp3,Smeḥsis i yemma-m!,Smeḥsis i yemma-m!,0.0,smeḥsis i yemmam,0.5,oui,oui,,
-common_voice_kab_22338433.mp3,Yiwen n wass ad n-uɣalen.,Yiwen n wass ad nuɣalen.,0.33,yiwen-nwass an uɣalen,0.67,oui,oui,,
-common_voice_kab_17588419.mp3,tasnawit ɛebban remḍan,Tasnawit ɛebban-rmeḍḍan.,0.33,tasnawitɛebba n ṛemḍan,1.0,oui,non,,
-common_voice_kab_23130544.mp3,Nniɣ-ak uhu.,Nniɣ-ak uhu!,0.0,niɣ-ak uhu,0.33,oui,oui,,
-common_voice_kab_20361336.mp3,Sṭaxṛen-d Yuba g uɣerbaz.,Staxren-d Yuba g uɛerbaz.,0.4,sṭaxren-d yuba eg uɣerbaz,0.4,oui,non,,
+path,sentence,blueraccoon,wer_blueraccoon,mms,wer_mms,ok_blueraccoon,ok_mms,ref_fausse,note,kabyle,ok_kabyle
+common_voice_kab_22326653.mp3,Wlac,Ulac.,1.0,ulac,1.0,oui,oui,,Wlac = Ulac (orthographe),Ulac.,oui
+common_voice_kab_22343243.mp3,Ɣriɣ-d i tɣellist.,Ɣriḍ i tɣellist.,0.5,ɣri di tɣellist,0.75,oui,oui,,revu (strict).,Ɣriɣ deg tɣellist.,non
+common_voice_kab_23229165.mp3,Ccwi nfaq-awen ay imzeɣyal!,Cfiɣ n Faqawen ay imzeɣyal.,0.6,cfiɣ n faqawen a imzeɣyad,1.0,oui,oui,,revu (strict). supposé : « 2 les deux » répété = phrase 3,Cfiɣen faqawen-a yimzeɣyal.,oui
+common_voice_kab_24489807.mp3,Aql-i deg-s i ttjerribeɣ.,Aql-i d deg-s i tt-tjerriba.,0.5,aqlid deg- sittjerribeɣ,0.83,non,oui,,revu (strict).,Aql-i d deg-s i ttjerribeɣ.,oui
+common_voice_kab_22855994.mp3,"Iḍelli, ɣabeɣ deg uɣerbaz.","Iḍelli, aba deg uheṛbaz.",0.5,iḍelli ada deg uɣerbaz,0.25,non,non,,,"Iḍelli, aba d ukeb uɣerbaz.",oui
+common_voice_kab_21577612.mp3,Tellam tettettem aṭas.,Tellim tettettmaṭas.,1.0,tellamtettettem aṭas,0.67,non,non,,,Tellim tettettem aṭas.,oui
+common_voice_kab_17542119.mp3,Ad yeks i lεedra n tefsut,Ad yekkes i leɛdren tefsugt.,0.67,ad yekksileɛedr n tefsut,0.5,non,non,,revu (strict). supposé : « 5 aucun » = phrase 7,Ad yekkes i leɛder n tefsut.,oui
+common_voice_kab_23175362.mp3,Aman ttazzalen ddaw tqenṭert.,Aman d tazzalen ddaw tqenṭert.,0.5,aman d tazzalen d awtqenṭert,1.0,oui,non,,d tazzalen = ttazzalen à l'oral,Aman ttazzalen ddaw tqenṭert.,oui
+common_voice_kab_18313059.mp3,Sɛan inebgawen.,Tɛanin bgawen.,1.0,sɛan inebgawen,0.0,non,oui,,,Sɛan inebgawen.,oui
+common_voice_kab_20494333.mp3,Ekk.,Ekk.,0.0,ikk,1.0,oui,oui,,ikk = Ekk,Kk.,non
+common_voice_kab_20148664.mp3,"Yunag s tmara ɣer Fransa deg useggas alef u ttɛemya u ṛebɛa u settin, syin akin ɣer Meṛṛuk.","Yunag, setmara ɣef Ransa di seg wass alef u tesɛemya u ṛebɛa U Settin s inakkin ɣer Lmerruk.",0.56,yiwen-iyesetemara ɣef fransa diseggas alfut sɛemyaw ṛebɛa usettin sinakkin ɣer lmeṛruk,0.83,non,oui,,revu (strict). MMS le plus proche,"Yuneg s tmara ɣef Fransa d iseggas alef u tesɛemya u rebɛa u settin, sin akkin ɣer Lmerruk.",oui
+common_voice_kab_17966408.mp3,Ayen yettɣimi d imuras akter n wayen ixeddem.,Ayen yettɣimi d imuras akk tanway n ixeddu.,0.5,ayen yettɣimi dimuras aktan wayen ixedda,0.62,non,oui,,revu (strict).,Ayen yettɣimi d imuras akk tanwa i n-ixeddu.,non
+common_voice_kab_20359321.mp3,D aḥric kan seg uɣbel.,D aḥric kan seg Google.,0.2,d aḥrif kan seg uɣbel,0.2,non,oui,,BlueR : uɣbel → Google,D aḥric kan seg uɣbel.,oui
+common_voice_kab_23067645.mp3,Ceyyeɛ-iyi-d ḥedd tura yakan.,Jeggeɣ yid-ḥedd tura yakan.,0.5,ceggeɛ-i yi-dḥedd t ura yakkan,1.17,non,oui,,,Jeyyɛ-iyi-d ḥedd tura yakan.,oui
+common_voice_kab_20357765.mp3,Nuzur.,D uzur.,2.0,nuzur,0.0,non,oui,,,D uzur.,non
+common_voice_kab_20392060.mp3,Ddut-asen s leɛqel.,Ddu tasens leɛqel-a.,1.0,ddut-asen s leɛqel,0.0,oui,oui,,revu (strict). MMS identique à la réf,Ddut-asen s leɛqel.,oui
+common_voice_kab_21513256.mp3,Llant swaswa deffir-i.,Llan swaswa deffir-i.,0.25,llantswaswad ffiri,1.0,non,oui,oui,revu (strict). MMS : orthographe seulement,Nnan-d swaswa deffir-i.,
+common_voice_kab_18281040.mp3,Dhut kan d yiman-nwen.,Dhu-t kan d yiman-nwen.,0.4,dhut kan d yiman-nwen,0.0,oui,oui,,MMS identique à la réf,Dhu-t kan d yiman-nwen.,oui
+common_voice_kab_24349855.mp3,Tzemreḍ ad yi-teǧǧeḍ ddqiqa nekk d Mayas?,Tzemreḍ ad iyi-teǧǧaḍ ddqiqen deg d mayya-s?,0.75,tzemreḍ-iyi teǧǧeḍ ṭqiqen deg d mayas,0.5,oui,non,,revu (strict).,Tzemreḍ ad iyi-teǧǧeḍ tqiqin deg tmayat?,non
+common_voice_kab_17581053.mp3,Ferneɣ ad mmteɣ gar yedlisen-iw.,Herneɣ ad mmteɣ gar yidlis n yimu.,0.67,terrneɣ ad mteɣ ger yebdisen-iw,0.67,non,non,,revu (strict). BlueR strictement faux,Herneɣ ad mmteɣ gar yeblisen-inu.,oui
+common_voice_kab_21766149.mp3,Tekksemt-aɣ-tent-id.,Teksemtaɣ-tent-id.,0.5,tekksemtaɣ-tent-id,0.5,oui,non,,,Tekksemt-aɣ-tent-id.,oui
+common_voice_kab_28791367.mp3,Iqeddacen-nni muhlen am tkeḍfin.,Iqeddac-nni muhlan-am deg teffin.,0.8,iqeddac-nnimuhlenamdeg tefḥim,1.0,oui,oui,,,Iqeddac-nni muhl-nnem deg tifin.,oui
+common_voice_kab_21843033.mp3,Idles-nwen d taqbaylit.,Idlisen-nwent taqbaylit.,0.75,yidlis-nwen d taqbaylit,0.25,oui,oui,,,Idles-nwen d taqbaylit.,oui
+common_voice_kab_18762286.mp3,"Yeqqim ɣef lbuṭa n walim, yettkiyyif Nasim, yettxemmim.","Yeqqim ɣef lbuṭel walim, yettkeyyif Nasim, yettxemmim.",0.38,yeqqim ɣef lbuṭan walim yettkeyyifenasim yettxemmim,0.5,oui,non,,,"Yeqqim ɣef lbuṭṭ n walim, yettkeyyif Nasim, yettxemmim.",oui
+common_voice_kab_19359970.mp3,Lehna i at tmeɣra.,Lehna i as-d-tmeɣra.,0.5,lehna iy at-tmeɣra,0.25,oui,oui,,,Lehna i as-d-tmeɣra.,non
+common_voice_kab_19334345.mp3,Ḍṣan akk.,Ḍḍsen akk.,0.5,ḍsan akk,0.5,oui,oui,,,Ḍsan akk.,oui
+common_voice_kab_22865297.mp3,Ur awent-reggleɣ tamuɣli.,Ur awent-reggleɣ tameɣli.,0.25,ur awent-regelleɣ tamuɣlit,0.5,oui,non,,,Ur awent-reggleɣ tamuɣli.,oui
+common_voice_kab_24230688.mp3,D aseɛdi win iwumi i tettwakkes lmeɛṣiya-s.,D asɛad-iw i umi tettwakkes lmeɛṣel-as.,0.75,d asɛediwin umi tettwakkas l meɛṣiyas,0.88,oui,oui,,,D aseɛdi win umi tettwakkes lmeɛṣ i ass.,oui
+common_voice_kab_17447145.mp3,aseqqamu unnig n tneslemt,"Aseqqamu unnig, netta ntelhemt.",0.5,aseqqamuunnig netnetlemt,1.0,,,oui,,Aseqqamu unnig n tnetelhemt.,oui
+common_voice_kab_20361344.mp3,Kkreɣ-d zikk ass-a.,Kkreɣ zik ass-a.,0.4,kkreɣ-d zik assa,0.6,oui,oui,,,Kkreɣ-d zik ass-a.,oui
+common_voice_kab_18378728.mp3,Ssnent ad xedment kullec?,Ssnent ad xedment kullec?,0.0,ssnent ad xedm-d kullec,0.5,oui,oui,,,Ssnent ad xedmet kullec?,oui
+common_voice_kab_21766148.mp3,At tmurt-is gezren-t am yiḍan.,Aɛd tmurt-is yezrent am yiḍan.,0.43,ɛt tmurt-is yezrent am yiḍan,0.43,oui,non,,,"Ɛed tmurt-is, yezrent am yiḍan.",oui
+common_voice_kab_22915781.mp3,Rut anect ay awen-yehwan.,Rufan ccetwen yehwan.,0.8,urufanct awen yehwan,0.6,,,oui,,Ruf anect ay awen-yehwan.,oui
+common_voice_kab_17408200.mp3,iwala asif azedgan,Iwala asif-as-d kan.,1.0,iwala asif az-dgi,0.67,,,oui,,Iwala asif-as-d kan.,oui
+common_voice_kab_23010508.mp3,Yumes uleṭṭuḍ n werkas-inu.,Yumes ur ṭṭur d nwerkas-inu.,0.8,yumes ur ṭṭuḍ n werkas-inu,0.4,oui,oui,,,Yumes ur ṭṭuḍ n werkas-inu.,oui
+common_voice_kab_18275964.mp3,Sarameɣ fukken fell-ak iɣeblan.,Sarameɣ fukken fell-ak iɣeblan.,0.0,srameɣ fukken fell-ak iɣeblan,0.2,oui,oui,,,Sarameɣ fukken fell-ak iɣeblan.,oui
+common_voice_kab_23072853.mp3,Anwa umi tettwaru tebṛat-nni?,Anwa i mmi-tt-wanu teɣraḍ-tt-nni?,1.2,anwa mi tettwaru tebrat-nni,0.4,non,oui,,,Anwa umi tettwaru tebṛat-nni?,oui
+common_voice_kab_18119602.mp3,Icedha ad iwali yelli-s.,Icetha ad iwel i yelli-s.,0.6,yecetha ad iweli yell-is,0.8,oui,oui,,,Yecteh ad iwel i yelli-s.,non
+common_voice_kab_22732782.mp3,Yuba yeffud.,Yuba ifud.,0.5,yuba yeffud,0.0,oui,oui,,,Yuba yeffud.,oui
+common_voice_kab_17771059.mp3,"Farzen-d yinagmayen izzayriyen ladɣa Mulud Mɛemri, Yusef Nasib d Salem Cakir talliyin n unerni n tmedyazt taqbaylit.","Ferzen, di inagma-in izzayriyen, ladɣa Mulud Mɛemri, Yusef Nasib, ssalem Cakar, talliyin nunar-nni n temdyes taqbaylit.",0.56,ferzen-d yinagmayen i zzayriyen la dɣamulid mɛemri yusef n asibsa lemcakir talliyin n unerni n temedyis taqbaylit,0.56,oui,non,,MMS ne distingue pas les noms propres,"Ferzen-d yinagem ayen i d-izzayriyen, ladɣa Mulud Mɛemmeri, Yusef Nasib, Assalem Chakar, talliyin n unnerni n temdyes taqbaylit.",oui
+common_voice_kab_18088977.mp3,Aserdas imekken abeckiḍ-is s argaz-nni.,Aserdas imekken amek i t-isargazen-nni.,0.57,aserdas imekken abeckitiss argaz-nni,0.43,non,oui,,,Aserdas imekken amek i t-isargaz-nni.,non
+common_voice_kab_17876111.mp3,Acḥal tuɣ tesεiḍ di leεmer-ik m'akken tekker lgirra?,Acḥal s uɣesɛaḍ leɛmer-ik makken i sker lgira!,0.8,acḥal s uɣ tsɛiẓ lɛmr-ik m akken iskerdira,0.6,non,non,,,Acḥal s uɣesɛa d leɛmer-ik ma ken-yesker lgara?,oui
+common_voice_kab_17948030.mp3,"Ma ikemmel itess akka, ilaq-as kan ad yeṭṭef aṭaksi ara t-yawin s axxam.",Ma ikemmel-itt taker ilaq kan ad yettaḍḍaf ataxiyat ittawin s axxam.,0.53,ma ikemlitessake ilaq kan ad yettaṭṭaf aṭaksiyat ittawin s axxam,0.6,non,non,,,"Ma ikemmel-it s akka, ilaq kan ad yettaḍḍaf faṭaksi-a tettawin s axxam.",non
+common_voice_kab_19188905.mp3,Irennu lgaz i tmes.,Irimen-nnu lgaz i tmes.,0.5,irrinnu lgazitnes,1.0,non,non,,,Irimen-uɣ lgaz i tmes.,oui
+common_voice_kab_18281402.mp3,Teddmeḍ-n leḥwayeǧ-im?,Teddmeḍḍen leḥwayeǧen.,1.0,xeddmeḍen leḥwayeǧi,1.0,oui,non,,"MMS faux, BlueR juste",Teddmeḍ-d n leḥwayeǧi?,oui
+common_voice_kab_19382442.mp3,Ayagi umi cfiɣ.,Ɣiagi umicfiɣ.,1.0,ayagi umi cfiɣ,0.0,non,oui,,,"Ɣeyyagi, umi kfiɣ.",oui
+common_voice_kab_17622375.mp3,Ad iruḥ ar tussna i iḥeṛcen.,Ad iruḥ ɣer tusna yeḥṛcen.,0.67,ad iruḥ ɣer tusen a iḥercen,0.67,oui,oui,,les deux justes,Ad iruḥ ɣer tussna iḥeṛcen.,oui
+common_voice_kab_28535070.mp3,Ur yessefk ad geɣ laman deg Lḥusin n Caɛban u Ṛemḍan.,Ur yessefk ad geɣ laman deg yixusin n cceɛban ur mmḍan.,0.36,ur yessefka deg aɣlaman deg uḥusin n ceɛban ur umḍan,0.73,oui,oui,,"BlueR plus complet, MMS reste juste",Ur yessefk ad geɣ laman deg Hussin n Caɛban u Ṛemḍan.,oui
+common_voice_kab_18313064.mp3,Zwir allaɣ-im.,Zwirellaɣ-im.,0.67,zwir laɣim,0.67,,,oui,,Zwir allaɣ-im.,oui
+common_voice_kab_35071333.mp3,"Zik sɛiɣ ileɣman, tura ulac ɣur-i.","Deg tariḍ i leɣman, ddeg tuda ur yelli ccɣuṛ-i.",1.29,zig sɛiɣ i leɣman tura ulac ɣur-i,0.43,non,oui,,,"Zik sɛiɣ ileɣman, tura ulac ɣur-i.",oui
+common_voice_kab_21577525.mp3,Tekkseḍ-asent-ten-id.,Tekkesdeɣ-asent-t-id.,0.5,tekkeseḍ-asent-t-id,0.5,non,oui,,,Tekkseḍ-asent-t-id.,oui
+common_voice_kab_18988130.mp3,"Ɛelmeɣ ad s-tiniḍ d timmuxlelt, maca ikad-iyi-d ḥemmleɣ uletma-k-nni tamecṭuḥt.","Ɛelmeɣ ad as-tiniḍ d timuxlen, tmaca ikad-iyi ḥemmleɣ, tmakt-nni tamecṭuḥt.",0.4,ɛelmeɣ ad as tinut timmuxlelt maca ikkad iyi-d ḥemmleɣ edtmat-nni tamecṭuḥ,0.47,oui,non,,"MMS faux, BlueR valide","Ɛelmeɣ ad as-tiniḍ d timuxlen, tmacca ikad-iyi ḥemmleɣ weltma-k n yiqamecṭuḥ.",non
+common_voice_kab_17579466.mp3,nekk yid-k zun d-atmaten,nekk yid-k ẓẓemdat mafan,0.5,nekk yidek zemdatmatan,0.83,non,non,oui,,Nekk yid-k ẓẓem d atmaten.,non
+common_voice_kab_17842137.mp3,Ad teddu tegrest.,Ad teddu trust.,0.33,ad teddu tegrest,0.0,non,oui,,,Ad teddu tegrest.,oui
+common_voice_kab_19061529.mp3,Tinifift tezzi yes-i.,Tin itif i tessazit-is i.,1.25,tinif-ift sezziysi,1.0,non,oui,,,Tinififet tzazzil-is.,non
+common_voice_kab_18568583.mp3,Smeḥsis i yemma-m!,Smeḥsis i yemma-m!,0.0,smeḥsis i yemmam,0.5,oui,oui,,,Smeḥs-is i yemma-m.,oui
+common_voice_kab_22338433.mp3,Yiwen n wass ad n-uɣalen.,Yiwen n wass ad nuɣalen.,0.33,yiwen-nwass an uɣalen,0.67,oui,oui,,,Yiwen n wass ad n-uɣalen.,oui
+common_voice_kab_17588419.mp3,tasnawit ɛebban remḍan,Tasnawit ɛebban-rmeḍḍan.,0.33,tasnawitɛebba n ṛemḍan,1.0,oui,non,,,Tasnawit tɛebbant remḍan.,non
+common_voice_kab_23130544.mp3,Nniɣ-ak uhu.,Nniɣ-ak uhu!,0.0,niɣ-ak uhu,0.33,oui,oui,,,Nniɣ-ak uhu.,oui
+common_voice_kab_20361336.mp3,Sṭaxṛen-d Yuba g uɣerbaz.,Staxren-d Yuba g uɛerbaz.,0.4,sṭaxren-d yuba eg uɣerbaz,0.4,oui,non,,,Staxren-d Yuba deg uɣerbaz.,oui

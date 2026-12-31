@@ -9,7 +9,7 @@ honnête, puis en faire une démo et une ligne de CV.
 |---|---|
 | 1. Mesure de départ | ✅ terminée le 25/11/2026 |
 | 2. Analyse des erreurs par un kabylophone | ✅ terminée le 10/12/2026 |
-| 3. Entraînement sur Kaggle | ⏳ en cours (3.0 à 3.2 faits, 3.3 lancée le 30/12/2026) |
+| 3. Entraînement sur Kaggle | ✅ terminée le 31/12/2026, objectif atteint |
 | 4. Démo et mise en valeur | à faire |
 | 5. L'agent (Whisper + Rag-Lois) | plus tard |
 
@@ -41,9 +41,11 @@ vraies erreurs, et pas juste des variantes d'écriture.
 | BlueRaccoon | **41,1 %** | 15,1 % | 33/55 |
 | MMS | 47,2 % | **13,5 %** | **37/55** |
 
+(Décompte du 10/12/2026. Une 6ᵉ référence jugée fausse le 31/12/2026 le ramène à 54 phrases, voir 3.4.)
+
 ---
 
-## ⏳ Étape 3 : Entraînement sur Kaggle
+## ✅ Étape 3 : Entraînement sur Kaggle
 
 C'est le cœur du projet, découpé en petites étapes : un entraînement qui plante après 8 heures coûte cher en temps.
 
@@ -94,24 +96,24 @@ C'est le cœur du projet, découpé en petites étapes : un entraînement qui pl
 - [x] Vérifier que les sauvegardes fonctionnent : reprise depuis `checkpoint-100`, perte 1,24 au pas 120.
 - Durée estimée du vrai entraînement : environ 3 h 45 par passage complet sur le train.
 
-### 3.3 : Entraînement complet
+### 3.3 : Entraînement complet ✅ (31/12/2026)
 - [x] Écrire le script (30/12/2026, `kaggle/entrainement.py`) : 2 passages, soit 9 528 pas (environ 7 h 30), et une
   sauvegarde tous les 1 000 pas sur un dépôt privé Hugging Face, car `/kaggle/working` a été perdu le 28/12/2026.
 - [x] Essai de l'envoi et de la reprise sur Kaggle (30/12/2026, `kaggle/essai_entrainement.ipynb`) : sauvegardes reçues
   aux pas 20 et 40 sur le dépôt privé, reprise réussie.
 - [x] Lancer `kaggle/entrainement_complet.ipynb` avec « Save & Run All » (lancé le 30/12/2026 vers 23 h 20, durée prévue
   8 à 9 h). Suivi : `last-checkpoint/trainer_state.json` sur le dépôt `Aminovic06/whisper-small-kabyle`.
-- [ ] Whisper-small sur tout le train, avec suivi du WER **et** du CER sur le *dev*, des phrases que le modèle
-  ne voit pas pendant l'entraînement.
-- [ ] Kaggle coupe les sessions au bout d'environ 12 heures, d'où une **sauvegarde régulière** du modèle
-  (*checkpoint*) pour pouvoir reprendre.
+- [x] Whisper-small sur tout le train, avec suivi du WER **et** du CER sur le *dev*, des phrases que le modèle
+  ne voit pas pendant l'entraînement. Au dernier pas (9 528) : WER 30,2 %, CER 10,9 % sur 500 phrases du dev.
+- [x] Kaggle coupe les sessions au bout d'environ 12 heures, d'où une **sauvegarde régulière** du modèle
+  (*checkpoint*) pour pouvoir reprendre. Finalement, aucune coupure.
 
-### 3.4 : Évaluation finale
-- [ ] `evaluer.py` sur les 500 mêmes phrases, avec le modèle ajouté au tableau du README.
-- [ ] Ajouter une 3ᵉ colonne à l'annotation des 60 phrases : notre modèle est-il compris ? Ça permet de comparer
-  aussi au jugement humain, pas seulement aux chiffres.
+### 3.4 : Évaluation finale ✅ (31/12/2026)
+- [x] `evaluer.py` sur les 500 mêmes phrases, avec le modèle ajouté au tableau du README : **WER 29,7 %, CER 10,9 %**.
+- [x] Ajouter une 3ᵉ colonne à l'annotation des 60 phrases : notre modèle est-il compris ? Ça permet de comparer
+  aussi au jugement humain, pas seulement aux chiffres. Sur 54 phrases : **notre modèle 42**, MMS 36, BlueRaccoon 33.
 
-### 3.5 : Si l'objectif n'est pas atteint
+### 3.5 : Si l'objectif n'est pas atteint (pas nécessaire)
 Plusieurs leviers sont possibles : entraîner plus longtemps, ajouter des données (les parties `other` ou `validated`
 de Common Voice), ou passer à un modèle plus gros (Whisper-medium). On choisit d'après les erreurs observées,
 pas au hasard.

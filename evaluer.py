@@ -28,6 +28,7 @@ MODELES = {
     "whisper-small": "openai/whisper-small",
     "blueraccoon": "BlueRaccoon/whisper-small-kab",
     "mms": "facebook/mms-1b-all",
+    "kabyle":"Aminovic06/whisper-small-kabyle",
 }
 
 
