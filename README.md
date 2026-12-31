@@ -4,7 +4,8 @@ Fine-tuning de Whisper (OpenAI) pour transcrire le kabyle, ma langue maternelle,
 rigoureuse face aux modèles existants.
 
 > Projet en cours. Modèle entraîné : **29,7 % de WER**, contre 41,1 % pour le meilleur Whisper kabyle publié,
-> sur les mêmes 500 phrases. Reste à faire : publication du modèle et démo.
+> sur les mêmes 500 phrases. Modèle publié : [Aminovic06/whisper-small-kabyle](https://huggingface.co/Aminovic06/whisper-small-kabyle).
+> Reste à faire : mettre la démo en ligne.
 
 ## Pourquoi
 
@@ -32,6 +33,8 @@ train 4,1 Go, dev 0,4 Go, test 0,5 Go (15 003 enregistrements), plus `other` et 
 python donnees.py                    # télécharge le test dans data/
 python evaluer.py whisper-small      # ou blueraccoon, mms, kabyle ; --n 500 par défaut
 ```
+
+Démo sur son propre ordinateur : `pip install gradio`, puis `python demo/app.py`.
 
 ## Résultats (test Common Voice 22, 500 phrases)
 

@@ -10,7 +10,7 @@ honnête, puis en faire une démo et une ligne de CV.
 | 1. Mesure de départ | ✅ terminée le 25/11/2026 |
 | 2. Analyse des erreurs par un kabylophone | ✅ terminée le 10/12/2026 |
 | 3. Entraînement sur Kaggle | ✅ terminée le 31/12/2026, objectif atteint |
-| 4. Démo et mise en valeur | à faire |
+| 4. Démo et mise en valeur | ⏳ en cours (modèle publié le 31/12/2026) |
 | 5. L'agent (Whisper + Rag-Lois) | plus tard |
 
 ---
@@ -121,9 +121,11 @@ pas au hasard.
 ---
 
 ## Étape 4 : Démo et mise en valeur
-- [ ] **Publier le modèle** sur Hugging Face, avec une fiche qui donne les chiffres et la méthode d'évaluation.
+- [x] **Publier le modèle** sur Hugging Face, avec une fiche qui donne les chiffres et la méthode d'évaluation
+  (31/12/2026, `fiche_modele.md`). Historique de l'entraînement gardé dans `resultats/entrainement.json`.
 - [ ] **Démo en ligne :** une page où l'on parle ou dépose un audio, et qui renvoie la transcription
-  (Gradio sur Hugging Face Spaces, gratuit).
+  (Gradio). Écrite et testée sur le Mac le 31/12/2026 (`demo/app.py`), pas encore en ligne : Hugging Face
+  demande maintenant un abonnement PRO pour héberger une page Gradio.
 - [ ] **README final**, avec les résultats et ce que l'analyse humaine a appris.
 - [ ] **Pousser sur GitHub** et ajouter une ligne au CV.
 
